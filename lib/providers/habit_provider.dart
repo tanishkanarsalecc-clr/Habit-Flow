@@ -4,7 +4,11 @@ class HabitProvider {
   static List<Habit> habits = [];
 
   static void addHabit(String name) {
-    habits.add(Habit(name: name));
+    habits.add(
+      Habit(
+        name: name,
+      ),
+    );
   }
 
   static void deleteHabit(int index) {
@@ -12,7 +16,9 @@ class HabitProvider {
   }
 
   static int completedHabits() {
-    return habits.where((h) => h.isCompleted).length;
+    return habits
+        .where((habit) => habit.isCompleted)
+        .length;
   }
 
   static void resetHabits() {
