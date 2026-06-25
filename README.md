@@ -15,5 +15,10 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+# Habit Flow Project
+
+This project is focused on **Habit Tracking**.  
+Users can add, update, and monitor their daily habits to improve consistency and productivity.
+
 Updated by Sonali
 
